@@ -147,7 +147,7 @@
 
 🔗 LinkedIn:  
 https://www.linkedin.com/in/gayathri-sri-lakshmi-vedantham-477471333?utm_source=share_via&utm_content=profile&utm_medium=member_android
-💻 GitHub:  
+ 💻 GitHub:  
 https://github.com/YOUR_USERNAME
 
 ---
